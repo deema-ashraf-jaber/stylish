@@ -39,7 +39,7 @@ class TImages {
   static const String verifyEmailLight2 =
       "assets/images/animations/verify_email_light2.jpg";
   static const String verifyEmailDark1 =
-      "assets/images/animations/verify_email_dark1.jpg";
+      "assets/images/animations/verify_email_dark1.png";
   static const String verifyEmailDark2 =
-      "assets/images/animations/verify_email_dark2.jpg";
+      "assets/images/animations/verify_email_dark2.png";
 }

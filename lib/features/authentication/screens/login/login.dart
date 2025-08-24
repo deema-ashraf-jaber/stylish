@@ -20,7 +20,7 @@ class LoginScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final dark = THelperFunctions.isDarkMode(context);
     return Scaffold(
-      backgroundColor: dark ? Colors.black : TColors.backgroundColor,
+      backgroundColor: dark ? Color(0xff121212) : TColors.backgroundColor,
       body: SingleChildScrollView(
         child: Padding(
           padding: TSpacingStyles.paddingWithAppBarHeight,

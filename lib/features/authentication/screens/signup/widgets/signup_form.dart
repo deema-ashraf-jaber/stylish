@@ -35,7 +35,9 @@ class TSignupForm extends StatelessWidget {
                       ),
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(10),
-                        color: TColors.SecondaryColor, // لون خلفية الأيقونة
+                        color: dark
+                            ? Color(0xFF2c2c2c)
+                            : TColors.SecondaryColor, // لون خلفية الأيقونة
                       ),
                       child: Icon(
                         Icons.person,
@@ -75,7 +77,9 @@ class TSignupForm extends StatelessWidget {
                       ),
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(10),
-                        color: TColors.SecondaryColor, // لون خلفية الأيقونة
+                        color: dark
+                            ? Color(0xFF2c2c2c)
+                            : TColors.SecondaryColor, // لون خلفية الأيقونة
                       ),
                       child: Icon(
                         Icons.email_outlined,
@@ -117,7 +121,9 @@ class TSignupForm extends StatelessWidget {
                       ),
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(10),
-                        color: TColors.SecondaryColor, // لون خلفية الأيقونة
+                        color: dark
+                            ? Color(0xFF2c2c2c)
+                            : TColors.SecondaryColor, // لون خلفية الأيقونة
                       ),
                       child: Icon(
                         Icons.lock,

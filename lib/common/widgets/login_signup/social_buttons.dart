@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../utils/constants/image_strings.dart';
 import '../../../utils/constants/sizes.dart';
+import '../../../utils/helpers/helper_functions.dart';
 
 class TSocialButtons extends StatelessWidget {
   const TSocialButtons({
@@ -16,6 +17,7 @@ class TSocialButtons extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final dark = THelperFunctions.isDarkMode(context);
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
@@ -26,8 +28,10 @@ class TSocialButtons extends StatelessWidget {
               width: 77.5,
               height: 77.5,
               decoration: BoxDecoration(
-                color: Colors.white,
-                border: Border.all(color: Colors.white),
+                color: dark ? Color(0xFF2c2c2c) : Colors.white,
+                border: dark
+                    ? Border.all(color: Color(0xFF2c2c2c))
+                    : Border.all(color: Colors.white),
                 borderRadius: BorderRadius.circular(100),
               ),
               child: IconButton(
@@ -44,8 +48,10 @@ class TSocialButtons extends StatelessWidget {
               width: 77.5,
               height: 77.5,
               decoration: BoxDecoration(
-                color: Colors.white,
-                border: Border.all(color: Colors.white),
+                color: dark ? Color(0xFF2c2c2c) : Colors.white,
+                border: dark
+                    ? Border.all(color: Color(0xFF2c2c2c))
+                    : Border.all(color: Colors.white),
                 borderRadius: BorderRadius.circular(100),
               ),
               child: IconButton(
@@ -59,6 +65,7 @@ class TSocialButtons extends StatelessWidget {
             ),
           ],
         ),
+        SizedBox(height: TSizes.spaceBtwItems),
         Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [

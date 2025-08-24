@@ -28,7 +28,8 @@ class SuccessScreen extends StatelessWidget {
             children: [
               Image(
                 image: dark ? AssetImage(image) : AssetImage(imageDark),
-                width: THelperFunctions.screenWidth() * 0.6,
+                width: THelperFunctions.screenWidth() * 0.8,
+                height: THelperFunctions.screenHeight() * 0.6,
               ),
               SizedBox(height: TSizes.spaceBtwSections),
               // Title & SubTitle

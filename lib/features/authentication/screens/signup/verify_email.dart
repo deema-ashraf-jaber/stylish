@@ -18,10 +18,10 @@ class VerifyEmailScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        automaticallyImplyLeading: false,
+        automaticallyImplyLeading: true,
         actions: [
           IconButton(
-            color: dark ? Colors.black : Colors.white,
+            color: dark ? Colors.white : Colors.black,
             onPressed: () => Get.offAll(() => LoginScreen()),
             icon: const Icon(CupertinoIcons.clear),
           ),
@@ -31,13 +31,15 @@ class VerifyEmailScreen extends StatelessWidget {
         child: Padding(
           padding: EdgeInsets.all(TSizes.defaultSpace),
           child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
             children: [
               // Image
               Image(
                 image: dark
                     ? AssetImage(TImages.verifyEmailDark1)
                     : AssetImage(TImages.verifyEmailLight1),
-                width: THelperFunctions.screenWidth() * 0.6,
+                width: THelperFunctions.screenWidth() * 0.8,
+                height: THelperFunctions.screenHeight() * 0.6,
               ),
               SizedBox(height: TSizes.spaceBtwSections),
               // Title & SubTitle

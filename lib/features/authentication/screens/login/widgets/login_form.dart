@@ -26,7 +26,9 @@ class TLoginForm extends StatelessWidget {
                   padding: EdgeInsets.symmetric(vertical: 10, horizontal: 12),
                   decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(10),
-                    color: TColors.SecondaryColor, // لون خلفية الأيقونة
+                    color: dark
+                        ? Color(0xFF2c2c2c)
+                        : TColors.SecondaryColor, // لون خلفية الأيقونة
                   ),
                   child: Icon(
                     Icons.email_outlined,
@@ -65,7 +67,9 @@ class TLoginForm extends StatelessWidget {
                   padding: EdgeInsets.symmetric(vertical: 10, horizontal: 12),
                   decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(10),
-                    color: TColors.SecondaryColor, // لون خلفية الأيقونة
+                    color: dark
+                        ? Color(0xFF2c2c2c)
+                        : TColors.SecondaryColor, // لون خلفية الأيقونة
                   ),
                   child: Icon(
                     Icons.lock,
@@ -73,7 +77,7 @@ class TLoginForm extends StatelessWidget {
                   ),
                 ),
                 filled: true,
-                fillColor: dark ? Color(0xFF2c2c2c) : Colors.white,
+                fillColor: dark ? Colors.black : Colors.white,
                 contentPadding: EdgeInsets.symmetric(horizontal: 10),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(10),
