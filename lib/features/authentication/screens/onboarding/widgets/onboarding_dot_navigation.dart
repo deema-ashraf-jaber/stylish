@@ -22,7 +22,7 @@ class onboardingDotNavigation extends StatelessWidget {
         controller: controller.pageController,
         onDotClicked: controller.dotNavigationClick,
         effect: ExpandingDotsEffect(
-          dotColor: dark ? Colors.white : Colors.black,
+          dotColor: dark ? Colors.white : Colors.grey,
           activeDotColor: TColors.PrimaryColor,
           dotHeight: 4,
         ),

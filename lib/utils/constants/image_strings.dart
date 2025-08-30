@@ -42,4 +42,11 @@ class TImages {
       "assets/images/animations/verify_email_dark1.png";
   static const String verifyEmailDark2 =
       "assets/images/animations/verify_email_dark2.png";
+
+  static const String dress = "assets/icons/categorise/dress.png";
+  static const String shirt = "assets/icons/categorise/shirt.png";
+  static const String tShirt = "assets/icons/categorise/tshirt.png";
+  static const String pants = "assets/icons/categorise/pants.png";
+  static const String arrival1 = "assets/icons/categorise/arrival1.png";
+  static const String arrival2 = "assets/icons/categorise/arrival2.png";
 }

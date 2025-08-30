@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:stylish/common/widgets/custom_shapes/containers/container_icon.dart';
+import 'package:stylish/features/authentication/screens/password_configuration/forget_password.dart';
+import 'package:stylish/navigation_menu.dart';
 import 'package:stylish/utils/constants/colors.dart';
 
 import '../../../../../utils/constants/sizes.dart';
@@ -21,19 +25,12 @@ class TLoginForm extends StatelessWidget {
               decoration: InputDecoration(
                 labelText: TTexts.email,
                 labelStyle: Theme.of(context).textTheme.labelMedium,
-                prefixIcon: Container(
-                  margin: EdgeInsets.only(left: 8, bottom: 6, top: 6),
-                  padding: EdgeInsets.symmetric(vertical: 10, horizontal: 12),
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(10),
-                    color: dark
-                        ? Color(0xFF2c2c2c)
-                        : TColors.SecondaryColor, // لون خلفية الأيقونة
-                  ),
-                  child: Icon(
-                    Icons.email_outlined,
-                    color: TColors.PrimaryColor, // لون الأيقونة
-                  ),
+                prefixIcon: ContainerIcon(
+                  icon: Icons.email_outlined,
+                  iconColorLight: TColors.PrimaryColor,
+                  iconColorDark: TColors.PrimaryColor,
+                  backgroundColorLight: TColors.SecondaryColor,
+                  backgroundColorDark: Color(0xFF2c2c2c),
                 ),
                 filled: true,
                 fillColor: dark ? Colors.black : Colors.white,
@@ -62,19 +59,12 @@ class TLoginForm extends StatelessWidget {
               decoration: InputDecoration(
                 labelText: TTexts.password,
                 labelStyle: Theme.of(context).textTheme.labelMedium,
-                prefixIcon: Container(
-                  margin: EdgeInsets.only(left: 8, bottom: 6, top: 6),
-                  padding: EdgeInsets.symmetric(vertical: 10, horizontal: 12),
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(10),
-                    color: dark
-                        ? Color(0xFF2c2c2c)
-                        : TColors.SecondaryColor, // لون خلفية الأيقونة
-                  ),
-                  child: Icon(
-                    Icons.lock,
-                    color: TColors.PrimaryColor, // لون الأيقونة
-                  ),
+                prefixIcon: ContainerIcon(
+                  icon: Icons.lock,
+                  iconColorLight: TColors.PrimaryColor,
+                  iconColorDark: TColors.PrimaryColor,
+                  backgroundColorLight: TColors.SecondaryColor,
+                  backgroundColorDark: Color(0xFF2c2c2c),
                 ),
                 filled: true,
                 fillColor: dark ? Colors.black : Colors.white,
@@ -112,15 +102,14 @@ class TLoginForm extends StatelessWidget {
 
                 /// Forget Password
                 TextButton(
-                  onPressed: () {},
+                  onPressed: () => Get.to(() => const ForgetPasswordScreen()),
                   child: Text(TTexts.forgetPassword),
                 ),
               ],
             ),
             const SizedBox(height: TSizes.spaceBtwSections),
             ElevatedButton(
-              onPressed: () {},
-              child: Text(TTexts.loginTitle),
+              onPressed: () => Get.to(() => const NavigationMenu()),
               style: ElevatedButton.styleFrom(
                 foregroundColor: dark ? Colors.black : Colors.white,
                 shape: RoundedRectangleBorder(
@@ -128,6 +117,7 @@ class TLoginForm extends StatelessWidget {
                 ),
                 padding: EdgeInsets.symmetric(vertical: 20, horizontal: 79),
               ),
+              child: Text(TTexts.loginTitle),
             ),
           ],
         ),

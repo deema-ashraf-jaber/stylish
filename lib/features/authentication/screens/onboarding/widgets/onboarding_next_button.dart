@@ -30,11 +30,11 @@ class OnBoardingNextButton extends StatelessWidget {
           children: [
             Text(
               "Next",
-              style: TextStyle(color: dark ? Colors.white : Colors.black),
+              style: TextStyle(color: dark ? Colors.black : Colors.white),
             ),
             Icon(
               Iconsax.arrow_right_3,
-              color: dark ? Colors.white : Colors.black,
+              color: dark ? Colors.black : Colors.white,
             ),
             // Icon(Iconsax.arrow_right_3),
             // Icon(Iconsax.arrow_right_3),

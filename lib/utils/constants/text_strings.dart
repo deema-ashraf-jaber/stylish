@@ -38,4 +38,17 @@ class TTexts {
 
   static const String tContinue = "Continue";
   static const String resendEmail = "Resend Email";
+  static const String forgetPasswordTitle = "Forget Password";
+  static const String forgetPasswordSubTitle =
+      "Don’t worry sometimes people can forget too , enter your email and we will send you a password reset link ";
+  static const String submit = "Submit";
+  static const String changeYourPasswordTitle = "Password Reset Email Sent";
+  static const String changeYourPasswordSubTitle =
+      "Your Account Security is our Priority! We've Sent You a Secure Link to Safely Change Your Password and Keep Your Account Protected";
+  static const String done = "Done";
+  static const String search = "Search items...";
+  static const String dress = "Dress";
+  static const String newArrival = "New Arrival";
+  static const String seeAll = "See All";
+  static const String arrivalText1 = "Long Sleeve Shirts";
 }

@@ -15,14 +15,13 @@ class VerifyEmailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final dark = THelperFunctions.isDarkMode(context);
-
     return Scaffold(
       appBar: AppBar(
-        automaticallyImplyLeading: true,
+        automaticallyImplyLeading: false,
         actions: [
           IconButton(
             color: dark ? Colors.white : Colors.black,
-            onPressed: () => Get.offAll(() => LoginScreen()),
+            onPressed: () => Get.offAll(() => const LoginScreen()),
             icon: const Icon(CupertinoIcons.clear),
           ),
         ],
@@ -31,9 +30,8 @@ class VerifyEmailScreen extends StatelessWidget {
         child: Padding(
           padding: EdgeInsets.all(TSizes.defaultSpace),
           child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              // Image
+              /// Image with 60% of screen width
               Image(
                 image: dark
                     ? AssetImage(TImages.verifyEmailDark1)
@@ -41,7 +39,7 @@ class VerifyEmailScreen extends StatelessWidget {
                 width: THelperFunctions.screenWidth() * 0.8,
                 height: THelperFunctions.screenHeight() * 0.6,
               ),
-              SizedBox(height: TSizes.spaceBtwSections),
+              SizedBox(height: TSizes.spaceBtwItems),
               // Title & SubTitle
               Text(
                 TTexts.confirmEmail,
@@ -73,7 +71,6 @@ class VerifyEmailScreen extends StatelessWidget {
                     subTitle: TTexts.yourAccountCreatedSubTitle,
                   ),
                 ),
-                child: Text(TTexts.tContinue),
                 style: ElevatedButton.styleFrom(
                   foregroundColor: dark ? Colors.black : Colors.white,
                   shape: RoundedRectangleBorder(
@@ -81,6 +78,7 @@ class VerifyEmailScreen extends StatelessWidget {
                   ),
                   padding: EdgeInsets.symmetric(vertical: 20, horizontal: 79),
                 ),
+                child: const Text(TTexts.tContinue),
               ),
               const SizedBox(height: TSizes.spaceBtwItems),
               TextButton(onPressed: () {}, child: Text(TTexts.resendEmail)),
